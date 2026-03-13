@@ -1,0 +1,247 @@
+.subscription-form-wrapper {
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.subscription-form-wrapper h2 {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin: 0 0 0.25rem;
+  color: var(--text);
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--text);
+  margin: 0 0 1.5rem;
+}
+
+.subscription-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.duration-info {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.duration-info h3 {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem;
+  color: var(--text-h);
+  text-transform: capitalize;
+}
+
+.duration-time {
+  font-size: 0.8125rem;
+  color: var(--text);
+  margin: 0 0 0.5rem;
+}
+
+.duration-desc {
+  font-size: 0.8125rem;
+  color: var(--text);
+  margin: 0;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 0.625rem 0.75rem;
+  font-size: 0.9375rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--text-h);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--text-h);
+}
+
+.form-group input::placeholder {
+  color: var(--text);
+  opacity: 0.6;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+.action-btn {
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--bg);
+  background: var(--text-h);
+  border: 1px solid var(--text-h);
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+
+.action-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.plan-cards {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.plan-card {
+  flex: 1;
+  padding: 0.875rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  font-family: inherit;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.plan-card:hover:not(:disabled) {
+  border-color: #a3a3a3;
+  background: var(--surface);
+}
+
+.plan-card.selected {
+  border-color: var(--text-h);
+  background: var(--surface);
+}
+
+.plan-card:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.plan-name {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+.plan-price {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.plan-connects {
+  font-size: 0.6875rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.message {
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  font-size: 0.8125rem;
+  border: 1px solid var(--border);
+}
+
+.message.error {
+  background: var(--surface);
+  border-color: var(--text);
+}
+
+.message.success {
+  background: var(--surface);
+}
+
+.message.success strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--text-h);
+}
+
+.message.success small {
+  font-size: 0.75rem;
+  color: var(--text);
+}
+
+.submit-btn {
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--bg);
+  background: var(--text-h);
+  border: 1px solid var(--text-h);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.submit-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.manage-subscription {
+  margin-bottom: 1.25rem;
+}
+
+.cancel-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text-h);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.cancel-btn:hover:not(:disabled) {
+  border-color: var(--text);
+  background: var(--surface);
+}
+
+.cancel-btn.secondary {
+  font-size: 0.75rem;
+}
+
+.cancel-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
